@@ -1,0 +1,8 @@
+{
+  "name": "LunaLove",
+  "description": "A safe and simple space for queer women to meet, chat, and build genuine local connections.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
